@@ -9,5 +9,5 @@ Served via jsDelivr:
 
 Homepage Lottie animations:
 
-- https://cdn.jsdelivr.net/gh/kliubyn/dealstream-assets@main/assets/lottie/dealstream-opportunities.json  (source: DS-Animation.json, 442x385, 60fps, 12.6s)
+- https://cdn.jsdelivr.net/gh/kliubyn/dealstream-assets@main/assets/lottie/dealstream-opportunities.json  (source: DS-Animation.json, 442x385, 60fps, 12.6s; photos re-encoded PNG -> WebP q85, 941KB -> 335KB)
 - https://cdn.jsdelivr.net/gh/kliubyn/dealstream-assets@main/assets/lottie/dealstream-connections.json    (source: Scene.json, 575x429, 60fps, 14s)
